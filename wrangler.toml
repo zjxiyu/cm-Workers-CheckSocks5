@@ -1,8 +1,16 @@
-name = "cm-workers-checksocks5"
-pages_build_output_dir = "."
+name = "cf-workers-check-socks5"
+main = "./_worker.js"
 compatibility_date = "2026-12-15"
+workers_dev = true
+keep_vars = true
 
-# Pages Functions advanced mode: _worker.js in the output directory handles requests.
 # Optional: override the footer HTML exposed as env.BEIAN
 # [vars]
 # BEIAN = "Example footer HTML"
+
+
+
+
+
+
+
